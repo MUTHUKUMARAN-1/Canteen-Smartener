@@ -1,0 +1,168 @@
+{
+  "three_policy_holdout_aggregate": {
+    "holdout_dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12"
+    ],
+    "penalty": 1.0,
+    "policies": [
+      {
+        "policy": "Historical / Naive",
+        "total_prepared": 3797,
+        "total_sold": 3648.0,
+        "waste_units": 149.0,
+        "lost_units": 209.4,
+        "waste_cost": 2092.0,
+        "lost_cost": 3353.52,
+        "total_cost": 5445.52
+      },
+      {
+        "policy": "Forecast-based",
+        "total_prepared": 3843,
+        "total_sold": 3771.7,
+        "waste_units": 71.3,
+        "lost_units": 85.7,
+        "waste_cost": 1316.16,
+        "lost_cost": 1500.76,
+        "total_cost": 2816.92
+      },
+      {
+        "policy": "Cost-optimized",
+        "total_prepared": 3891,
+        "total_sold": 3790.6,
+        "waste_units": 100.4,
+        "lost_units": 66.8,
+        "waste_cost": 1606.4,
+        "lost_cost": 1292.12,
+        "total_cost": 2898.52
+      }
+    ],
+    "per_item_note": "Evaluated across 5 chronological holdout day(s)."
+  },
+  "sample_item_biryani_normal": [
+    {
+      "policy": "Historical / Naive",
+      "quantity": 97,
+      "actual_demand_avg": 104.94,
+      "units_sold_avg": 96.9,
+      "waste_units": 0.1,
+      "lost_units": 8.04,
+      "waste_cost": 3.62,
+      "lost_cost": 257.12,
+      "total_cost": 260.74,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 97 units (shelf life 4.0 h over 4.0 h service)."
+    },
+    {
+      "policy": "Forecast-based",
+      "quantity": 105,
+      "actual_demand_avg": 104.94,
+      "units_sold_avg": 103.35,
+      "waste_units": 1.65,
+      "lost_units": 1.59,
+      "waste_cost": 62.68,
+      "lost_cost": 50.86,
+      "total_cost": 113.54,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 105 units (shelf life 4.0 h over 4.0 h service)."
+    },
+    {
+      "policy": "Cost-optimized",
+      "quantity": 104,
+      "actual_demand_avg": 104.94,
+      "units_sold_avg": 102.75,
+      "waste_units": 1.25,
+      "lost_units": 2.19,
+      "waste_cost": 47.55,
+      "lost_cost": 70.12,
+      "total_cost": 117.67,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 104 units (shelf life 4.0 h over 4.0 h service)."
+    }
+  ],
+  "sample_item_biryani_event": [
+    {
+      "policy": "Historical / Naive",
+      "quantity": 97,
+      "actual_demand_avg": 131.17,
+      "units_sold_avg": 97.0,
+      "waste_units": 0.0,
+      "lost_units": 34.17,
+      "waste_cost": 0.0,
+      "lost_cost": 1093.59,
+      "total_cost": 1093.59,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 97 units (shelf life 4.0 h over 4.0 h service)."
+    },
+    {
+      "policy": "Forecast-based",
+      "quantity": 130,
+      "actual_demand_avg": 131.17,
+      "units_sold_avg": 128.44,
+      "waste_units": 1.56,
+      "lost_units": 2.74,
+      "waste_cost": 59.44,
+      "lost_cost": 87.65,
+      "total_cost": 147.09,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 130 units (shelf life 4.0 h over 4.0 h service)."
+    },
+    {
+      "policy": "Cost-optimized",
+      "quantity": 129,
+      "actual_demand_avg": 131.17,
+      "units_sold_avg": 127.67,
+      "waste_units": 1.33,
+      "lost_units": 3.5,
+      "waste_cost": 50.4,
+      "lost_cost": 112.03,
+      "total_cost": 162.43,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 129 units (shelf life 4.0 h over 4.0 h service)."
+    }
+  ],
+  "sample_item_biryani_high_penalty": [
+    {
+      "policy": "Historical / Naive",
+      "quantity": 97,
+      "actual_demand_avg": 104.94,
+      "units_sold_avg": 96.9,
+      "waste_units": 0.1,
+      "lost_units": 8.04,
+      "waste_cost": 3.62,
+      "lost_cost": 899.93,
+      "total_cost": 903.55,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 97 units (shelf life 4.0 h over 4.0 h service)."
+    },
+    {
+      "policy": "Forecast-based",
+      "quantity": 105,
+      "actual_demand_avg": 104.94,
+      "units_sold_avg": 103.35,
+      "waste_units": 1.65,
+      "lost_units": 1.59,
+      "waste_cost": 62.68,
+      "lost_cost": 178.01,
+      "total_cost": 240.69,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 105 units (shelf life 4.0 h over 4.0 h service)."
+    },
+    {
+      "policy": "Cost-optimized",
+      "quantity": 109,
+      "actual_demand_avg": 104.94,
+      "units_sold_avg": 104.76,
+      "waste_units": 4.24,
+      "lost_units": 0.18,
+      "waste_cost": 161.09,
+      "lost_cost": 20.05,
+      "total_cost": 181.14,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 109 units (shelf life 4.0 h over 4.0 h service)."
+    }
+  ]
+}

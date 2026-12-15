@@ -1,0 +1,49 @@
+{
+  "executed_at": "2026-12-15T04:05:46.414375+00:00",
+  "AT-01": {
+    "description": "Best-selling item sells out early -> model cannot assume observed sales equal unconstrained demand",
+    "passed": true,
+    "censored_rows_detected": 80,
+    "naive_model_mean_pred": 102.02,
+    "censor_adjusted_mean_pred": 111.1
+  },
+  "AT-02": {
+    "description": "Planned campus event gets cancelled -> forecast and prep recommendations respond",
+    "passed": true,
+    "date": "2026-12-14",
+    "total_recommended_with_event": 1043,
+    "total_recommended_event_cancelled": 846,
+    "delta_units": 197
+  },
+  "AT-03": {
+    "description": "Mentor changes shortage penalty -> preparation quantities and cost trade-offs recalculate",
+    "passed": true,
+    "item_id": "biryani",
+    "penalty_0_5x": {
+      "policy": "Cost-optimized",
+      "quantity": 102,
+      "actual_demand_avg": 104.94,
+      "units_sold_avg": 101.22,
+      "waste_units": 0.78,
+      "lost_units": 3.72,
+      "waste_cost": 29.46,
+      "lost_cost": 59.44,
+      "total_cost": 88.9,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 102 units (shelf life 4.0 h over 4.0 h service)."
+    },
+    "penalty_3_5x": {
+      "policy": "Cost-optimized",
+      "quantity": 109,
+      "actual_demand_avg": 104.94,
+      "units_sold_avg": 104.76,
+      "waste_units": 4.24,
+      "lost_units": 0.18,
+      "waste_cost": 161.09,
+      "lost_cost": 20.05,
+      "total_cost": 181.14,
+      "days": 21,
+      "batch_note": "Prepare in 1 batch(es) of <= 109 units (shelf life 4.0 h over 4.0 h service)."
+    }
+  }
+}

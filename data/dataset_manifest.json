@@ -1,0 +1,32 @@
+{
+  "project_code": "ML-05",
+  "dataset_file": "canteen_synthetic_4w_plus_2d_spot.csv",
+  "total_rows": 208,
+  "service_days": 26,
+  "synthetic_rows": 192,
+  "observed_spot_rows": 16,
+  "date_range": [
+    "2026-11-13",
+    "2026-12-12"
+  ],
+  "source_attribution": "Transparent synthetic demand over 4+ weeks (synthetic_4w) combined with 2 days of structured observed spot-count records (observed_spot: 2026-12-11, 2026-12-12). Synthetic rows are explicitly tagged and never represented as observed canteen sales.",
+  "license": "CC0-1.0 / Internal Academic Project Dataset (ML-05 Smart Canteen)",
+  "surprising_demand_day": {
+    "date": "2026-12-08",
+    "description": "Unexpected rain + pre-exam study crowd drove +38% surge on Filter Coffee, Samosa, and Veg Biryani."
+  },
+  "schema_fields": [
+    "service_date",
+    "meal_slot",
+    "item_id",
+    "units_prepared",
+    "units_sold",
+    "leftover_units",
+    "other_disposal",
+    "price_band",
+    "event_flag",
+    "day_type",
+    "data_source",
+    "notes"
+  ]
+}

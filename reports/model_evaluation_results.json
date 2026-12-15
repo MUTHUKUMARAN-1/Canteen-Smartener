@@ -1,0 +1,174 @@
+{
+  "selected_model": "Gradient Boosting Regressor",
+  "validation": {
+    "mae": 9.352,
+    "rmse": 11.919,
+    "mape": 9.79,
+    "r2": 0.9259
+  },
+  "test": {
+    "mae": 7.124,
+    "rmse": 9.585,
+    "mape": 8.54,
+    "r2": 0.9491
+  },
+  "baseline_validation": {
+    "mae": 9.125,
+    "rmse": 11.936,
+    "mape": 9.31,
+    "r2": 0.9257
+  },
+  "baseline_test": {
+    "mae": 7.159,
+    "rmse": 9.197,
+    "mape": 7.93,
+    "r2": 0.9531
+  },
+  "candidates": [
+    {
+      "candidate_name": "Seasonal Rolling Baseline",
+      "val": {
+        "mae": 9.125,
+        "rmse": 11.936,
+        "mape": 9.31,
+        "r2": 0.9257
+      },
+      "test": {
+        "mae": 7.159,
+        "rmse": 9.197,
+        "mape": 7.93,
+        "r2": 0.9531
+      },
+      "hyperparameters": {
+        "window": "expanding_day_type",
+        "event_uplift": "empirical"
+      }
+    },
+    {
+      "candidate_name": "Linear Regression (Ridge)",
+      "val": {
+        "mae": 10.23,
+        "rmse": 12.911,
+        "mape": 11.11,
+        "r2": 0.9131
+      },
+      "test": {
+        "mae": 7.454,
+        "rmse": 9.735,
+        "mape": 8.39,
+        "r2": 0.9475
+      },
+      "hyperparameters": {
+        "alpha": "1.5"
+      }
+    },
+    {
+      "candidate_name": "Random Forest Regressor",
+      "val": {
+        "mae": 10.582,
+        "rmse": 13.991,
+        "mape": 10.27,
+        "r2": 0.898
+      },
+      "test": {
+        "mae": 7.189,
+        "rmse": 9.567,
+        "mape": 8.71,
+        "r2": 0.9493
+      },
+      "hyperparameters": {
+        "max_depth": "8",
+        "min_samples_leaf": "2",
+        "n_estimators": "120"
+      }
+    },
+    {
+      "candidate_name": "Gradient Boosting Regressor",
+      "val": {
+        "mae": 9.352,
+        "rmse": 11.919,
+        "mape": 9.79,
+        "r2": 0.9259
+      },
+      "test": {
+        "mae": 7.124,
+        "rmse": 9.585,
+        "mape": 8.54,
+        "r2": 0.9491
+      },
+      "hyperparameters": {
+        "alpha": "0.9",
+        "learning_rate": "0.06",
+        "max_depth": "3",
+        "min_samples_leaf": "1",
+        "n_estimators": "120"
+      }
+    }
+  ],
+  "holdout_error_examples": [
+    {
+      "service_date": "2026-12-08",
+      "item_id": "samosa",
+      "item_name": "Samosa",
+      "adjusted_demand": 169.12,
+      "predicted": 145.6,
+      "abs_error": 23.5,
+      "event_flag": 0,
+      "is_censored": true
+    },
+    {
+      "service_date": "2026-12-09",
+      "item_id": "idli",
+      "item_name": "Idli (2 pcs)",
+      "adjusted_demand": 136.64,
+      "predicted": 114.0,
+      "abs_error": 22.6,
+      "event_flag": 0,
+      "is_censored": true
+    },
+    {
+      "service_date": "2026-12-12",
+      "item_id": "filter-coffee",
+      "item_name": "Filter Coffee",
+      "adjusted_demand": 104.0,
+      "predicted": 124.3,
+      "abs_error": 20.3,
+      "event_flag": 0,
+      "is_censored": false
+    }
+  ],
+  "split": {
+    "train_dates": [
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-30",
+      "2026-12-01"
+    ],
+    "val_dates": [
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-07"
+    ],
+    "test_dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12"
+    ]
+  }
+}

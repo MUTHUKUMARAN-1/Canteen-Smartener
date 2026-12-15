@@ -1,0 +1,4 @@
+service_date,item_id,item_name,adjusted_demand,predicted,abs_error,event_flag,is_censored
+2026-12-08,samosa,Samosa,169.12,145.6,23.5,0,True
+2026-12-09,idli,Idli (2 pcs),136.64,114.0,22.6,0,True
+2026-12-12,filter-coffee,Filter Coffee,104.0,124.3,20.3,0,False

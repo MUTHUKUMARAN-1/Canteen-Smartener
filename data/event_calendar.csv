@@ -1,0 +1,4 @@
+service_date,event_name,event_type,expected_uplift,is_cancelled,notes
+2026-11-20,Campus Tech Symposium,academic_event,1.26,False,Observed historical campus event day.
+2026-12-04,Inter-Department Cultural Day,cultural_event,1.28,False,Observed historical campus event day.
+2026-12-14,Department Project Expo,campus_event,1.25,False,Upcoming planned event for forecast & cancellation testing (AT-02).
